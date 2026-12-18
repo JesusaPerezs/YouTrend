@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 
 
-days = ["2026-12-16", "2026-12-17"]
+days = ["2026-12-16", "2026-12-17", "2026-12-18"]
 rows = []
 
 for day in days:
@@ -22,10 +22,7 @@ for day in days:
 
 df = pd.DataFrame(rows)
 
-df_16 = df[df["day"] == "2026-12-16"]
-df_17 = df[df["day"] == "2026-12-17"]
+dias_por_video = df.groupby("id")["day"].count()
 
-repetidos = df_17["id"].isin(df_16["id"])
-
-print(repetidos.sum())
-print(repetidos.sum() / len(df_17) * 100)
+print(dias_por_video.value_counts())
+print(dias_por_video.mean())
