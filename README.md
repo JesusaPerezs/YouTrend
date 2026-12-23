@@ -10,3 +10,11 @@
 Consulta: [`sql/q2_categoria_por_pais.sql`](sql/q2_categoria_por_pais.sql)
 
 > Datos de 7 días. Los porcentajes cuentan lugares en el top (video × día).
+
+**Q3. ¿Qué categoría genera más comentarios por cada 1,000 vistas?**
+(MX, 22 de diciembre de 2026, categorías con 5 videos o más, sin videos con comentarios desactivados)
+
+- Música encabeza con 3.3 comentarios por cada 1,000 vistas, seguida de Personas y blogs (2.8).
+- Entretenimiento queda al final con 1.0.
+
+Consulta: [`sql/q3_comentarios_por_mil.sql`](sql/q3_comentarios_por_mil.sql)
