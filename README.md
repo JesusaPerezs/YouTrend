@@ -18,3 +18,6 @@ Consulta: [`sql/q2_categoria_por_pais.sql`](sql/q2_categoria_por_pais.sql)
 - Entretenimiento queda al final con 1.0.
 
 Consulta: [`sql/q3_comentarios_por_mil.sql`](sql/q3_comentarios_por_mil.sql)
+
+## Calidad de datos
+- 2026-12-24: sin datos (no se corrió la ingesta). La API no permite recuperar días pasados.
